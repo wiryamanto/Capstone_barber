@@ -1,0 +1,5 @@
+{
+  "name": "BarberAdmin Dashboard",
+  "description": "An admin dashboard for barbershops to manage bookings, live queues, barbers, and view booking history.",
+  "requestFramePermissions": []
+}
